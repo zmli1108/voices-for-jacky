@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为 Jacky Liang 发声 · Voices for Jacky</title>
+<meta name="description" content="纪念纽约华人厨师梁杰财。查阅公众人物、品牌与机构的声援、捐赠及社区行动，每条记录附公开来源。A bilingual record of public support for Jacky Liang and his family.">
+<meta name="theme-color" content="#102733">
+<link rel="icon" href="./candle.svg">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./brooklyn.js"></script>
+<script defer src="./records.js"></script>
+<script defer src="./directory.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-4m-6 7 6 4"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h8m6 0h4"/><circle cx="10" cy="7" r="2.7"/><circle cx="14" cy="17" r="2.7"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 6 0 0 1 16 0v1"/></symbol>
+  <symbol id="shop" viewBox="0 0 24 24"><path d="m3 9 2-6h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Zm1.5 3v9h15v-9M10 21v-6h4v6M9 9l1-6m5 6-1-6"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6M7 11l-2 2a4.25 4.25 0 0 0 6 6l3-3M17 13l2-2a4.25 4.25 0 0 0-6-6l-3 3"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+</svg>
+<header>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="bar">
+    <nav class="wrap">
+      <a class="wordmark" href="#top"><img src="./candle.svg" alt="" width="32" height="39">Voices for Jacky</a>
+      <div id="navlinks">
+        <a href="#directory" class="active" data-i="dir">声援名录</a>
+        <button data-info="about" data-i="about">关于 Jacky</button>
+        <button data-info="method" data-i="method">收录说明</button>
+      </div>
+      <div class="tools">
+        <button id="language"><svg><use href="#globe"/></svg><span>EN</span></button>
+        <button id="shareBtn"><svg><use href="#share"/></svg><span data-i="shareBtn">分享</span></button>
+        <button id="navBtn" aria-expanded="false" aria-controls="navlinks" aria-label="菜单"><svg><use href="#menu"/></svg></button>
+      </div>
+    </nav>
+  </div>
+  <div class="hero wrap">
+    <div class="kicker">IN MEMORY OF JACKY LIANG</div>
+    <h1 data-i="title">为 Jacky Liang 发声</h1>
+    <p data-i="intro">记录公众人物、品牌与社区为纽约华人厨师梁杰财及其家人发出的声音与提供的帮助。</p>
+    <div class="updated"><svg><use href="#clock"/></svg><span id="reviewed"></span></div>
+  </div>
+</header>
+<main id="directory" class="wrap">
+  <div class="section-title">
+    <h2 data-i="dir">声援名录</h2>
+    <a class="suggest" href="https://github.com/zmli1108/voices-for-jacky/issues/new" target="_blank" rel="noopener noreferrer"><span data-i="suggest">补充或纠错</span><svg><use href="#up"/></svg></a>
+  </div>
+  <div class="toolbar">
+    <div id="types" role="group" aria-label="收录对象"></div>
+    <div class="controls">
+      <label class="search"><svg><use href="#find"/></svg><input id="search" type="search" autocomplete="off" placeholder="搜索姓名、品牌或关键词"></label>
+      <div class="select"><svg><use href="#sliders"/></svg><span id="tagText"></span><svg><use href="#chev"/></svg><select id="action" aria-label="声援方式"></select></div>
+      <button id="view" aria-label="切换为列表"><svg><use href="#list"/></svg></button>
+    </div>
+  </div>
+  <div id="status" hidden><span aria-live="polite" id="matches"></span><button data-reset data-i="clear">清除筛选</button></div>
+  <section id="results" aria-label="声援记录"></section>
+  <div id="empty" hidden><svg><use href="#find"/></svg><h3 data-i="empty">没有找到匹配的记录</h3><p data-i="help">试试中英文名字、品牌简称，或清除当前筛选。</p><button data-reset data-i="clear">清除筛选</button></div>
+  <button id="more" hidden><span></span><svg><use href="#chev"/></svg></button>
+  <noscript>请启用 JavaScript 以检索名录，或在 <a href="https://github.com/zmli1108/voices-for-jacky/blob/main/records.js">GitHub</a> 阅读全部记录。</noscript>
+</main>
+<footer>
+ <div class="wrap">
+  <div><b>Voices for Jacky</b><p data-i="note">独立整理的公开资料，非家属官方网站。本站不经手捐款。</p></div>
+  <div class="bottomlinks"><button data-info="method" data-i="method">收录说明</button><a href="https://github.com/zmli1108/voices-for-jacky" target="_blank" rel="noopener noreferrer">GitHub <svg><use href="#up"/></svg></a><a href="#top" id="backTop" aria-label="返回顶部"><svg><use href="#arrow"/></svg></a></div>
+ </div>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title"><div class="panel-inner"><button id="dismiss" aria-label="关闭" autofocus><svg><use href="#close"/></svg></button><div id="panelContent"></div></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
