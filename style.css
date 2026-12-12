@@ -202,3 +202,10 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Keep the date above the illuminated skyline on small screens. */
+h1,.hero p{text-wrap:balance}
+@media(max-width:759px){
+ .hero{padding-bottom:clamp(160px,49vw,204px)}
+ .updated{color:#e0e7eb;text-shadow:0 1px 3px #102532}
+}
